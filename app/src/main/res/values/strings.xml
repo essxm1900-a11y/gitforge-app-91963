@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ديوني للديون</string>
+    <string name="app_tagline">سجل ديونك وتابع التزاماتك بكل سهولة وأمان</string>
+    <string name="features_title">المميزات</string>
+    <string name="built_with">تم بناء هذا التطبيق تلقائيًا عبر GitForge</string>
+    <string-array name="features">
+        <item>تسجيل سريع للديون والمبالغ</item>
+        <item>متابعة مواعيد السداد</item>
+        <item>إحصائيات إجمالية للمديونيات</item>
+        <item>تنبيهات ذكية للتذكير بالسداد</item>
+    </string-array>
+</resources>
